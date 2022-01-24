@@ -8,7 +8,7 @@ This wiki contains all the documentation for  FRC Team 3602 Robomos' 2022 Rapid 
 This lists all the motors needed for our subsystems.
 
 ### Drivetrain
-* Falcon 500 [frontLeft]
+* Falcon 500 | frontLeft
 * Falcon 500 / backLeft
 * Falcon 500 / frontRight
 * Falcon 500 / backRight
