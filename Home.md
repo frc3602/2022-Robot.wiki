@@ -21,6 +21,8 @@ This lists all the motors needed for our subsystems.
 * Falcon 500 / armRight
 
 ### Shooter
+* Falcon 500 / motorTop
+* Falcon 500 / motorBottom
 
 ### Intake
 * Falcon 500 / intake
