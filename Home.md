@@ -14,3 +14,7 @@ This lists all the motors needed for our subsystems.
 * Falcon 500 / backRight
 
 ### Climber
+* Falcon 500 / 
+* Falcon 500 / 
+* Falcon 500 / 
+* Falcon 500 / 
