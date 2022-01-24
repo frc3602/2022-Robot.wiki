@@ -1,3 +1,1 @@
-### Team 3602's 2022 Robot Wiki
-
-This repository contains the code for FRC Team 3602 Robomos' 2022 Rapid React robot. 
+This wiki contains all the documentation for  FRC Team 3602 Robomos' 2022 Rapid React robot.
