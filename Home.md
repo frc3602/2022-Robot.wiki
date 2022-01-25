@@ -46,5 +46,6 @@ This lists all the motors needed for our subsystems.
 ### Shooter
 
 ### Intake
+* IntakeControl
 
 ### Index
