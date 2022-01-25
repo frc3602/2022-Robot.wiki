@@ -31,3 +31,20 @@ This lists all the motors needed for our subsystems.
 * 550 / motorTop
 * 550 / motorBottom
 * 550 / motorExtra
+
+## Commands
+
+### Drivetrain
+* DriveCommand
+
+### Climber
+* ClimbExtend
+* ClimbRetract
+* ClimbPivot
+* ClimbControl
+
+### Shooter
+
+### Intake
+
+### Index
