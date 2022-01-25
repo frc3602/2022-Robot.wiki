@@ -25,7 +25,9 @@ This lists all the motors needed for our subsystems.
 * Falcon 500 / motorBottom
 
 ### Intake
-* Falcon 500 / intake
+* Falcon 500 / intakeMotor
 
 ### Index
-Iunno
+* 550 / motorTop
+* 550 / motorBottom
+* 550 / motorExtra
