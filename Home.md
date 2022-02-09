@@ -26,7 +26,8 @@ This lists all the motors needed for our subsystems.
 * Falcon 500 / motorBottom
 
 ### Intake
-* Falcon 500 / intakeMotor
+* Falcon 500 / intakeSpinMotor
+* Falcon 500 / intakePivotMotor
 
 ### Index
 * 550 / motorTop
@@ -48,6 +49,8 @@ This lists all the motors needed for our subsystems.
 ### Shooter
 
 ### Intake
+* IntakeSpin
+* IntakePivot
 * IntakeControl
 
 ### Index
