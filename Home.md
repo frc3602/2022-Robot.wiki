@@ -5,6 +5,7 @@ This wiki contains all the documentation for  FRC Team 3602 Robomos' 2022 Rapid 
 * [https://seamonsters-2605.github.io/archive/mecanum/](https://seamonsters-2605.github.io/archive/mecanum/)
 * [https://first.wpi.edu/wpilib/allwpilib/docs/release/java/index.html](https://first.wpi.edu/wpilib/allwpilib/docs/release/java/index.html)
 * [https://store.ctr-electronics.com/content/api/java/html/index.html](https://store.ctr-electronics.com/content/api/java/html/index.html)
+* [https://codedocs.revrobotics.com/java/com/revrobotics/package-summary.html](https://codedocs.revrobotics.com/java/com/revrobotics/package-summary.html)
 
 ## Subsystems
 This lists all the motors needed for our subsystems.
